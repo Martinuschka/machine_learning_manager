@@ -1,14 +1,14 @@
 # machine_learning_manager
 
-this python script evaluates different ML-algorithms on given data (CSV)
+This Python script evaluates different machine learning algorithms using data provided in a CSV file.
 
-data visualization using histogramm, scatter matrix, table 
+The data is visualized with histograms, scatter matrices, and tables.
 
-each of the 8 algorithms runs in separate processes/threads
+Each of the eight algorithms runs in a separate process or thread.
 
-result as diagram for classification or regression
+The results are presented as diagrams for both classification and regression tasks.
 
-(using tkinter for window GUI)
+The graphical user interface is implemented using Tkinter.
 
 ## csv requirements
 - UTF8
