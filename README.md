@@ -2,7 +2,7 @@
 
 This Python script evaluates different machine learning algorithms using data provided in a CSV file. The data is visualized with histograms, scatter matrices, and tables. Each of the eight algorithms runs in a separate process or thread. The results are presented as diagrams for both classification and regression tasks. The graphical user interface is implemented using Tkinter.
 
-## Installation
+## usage
 
 ```bash
 python -m venv .venv
