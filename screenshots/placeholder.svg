@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">Screenshot placeholder</title>
+  <desc id="description">Placeholder for an application screenshot</desc>
+  <rect width="960" height="540" fill="#f6f8fa"/>
+  <rect x="1.5" y="1.5" width="957" height="537" rx="8" fill="none" stroke="#d0d7de" stroke-width="3"/>
+  <rect x="400" y="190" width="160" height="120" rx="12" fill="#eaeef2" stroke="#afb8c1" stroke-width="3"/>
+  <path d="M430 280l40-40 25 25 20-20 20 20" fill="none" stroke="#8c959f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="520" cy="225" r="10" fill="#8c959f"/>
+  <text x="480" y="350" text-anchor="middle" fill="#57606a" font-family="Arial, sans-serif" font-size="28">Screenshot placeholder</text>
+</svg>

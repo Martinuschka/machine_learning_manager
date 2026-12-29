@@ -16,3 +16,7 @@ This Python script evaluates different machine learning algorithms using data pr
 - RF, RandomForestClassifier
 - NB, GaussianNB
 - SVM, SVC (SupportVectorClassifier)
+
+## screenshot
+
+![Screenshot placeholder](screenshots/placeholder.svg)
