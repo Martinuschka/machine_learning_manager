@@ -19,4 +19,4 @@ This Python script evaluates different machine learning algorithms using data pr
 
 ## screenshot
 
-![Screenshot placeholder](screenshots/placeholder.svg)
+![gui_screenshot](screenshots/mlm_gui_crop.png)
